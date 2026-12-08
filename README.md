@@ -49,7 +49,7 @@ A simulated warehouse where a fleet of robots takes orders, drives the aisles wi
   - a 4-layer STM32F103 + RFM95W dev board with USB-C, CAN and a separate LoRa supply rail
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Stavyansh/PCB-Design/master/stm32-lora-devboard/images/3d-1.jpg" width="640"/>
+  <img src="https://raw.githubusercontent.com/Stavyansh/PCB-Design/master/stm32-lora-devboard/images/fabricated-1.jpg" width="640"/>
 </p>
 
 ---
