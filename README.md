@@ -1,0 +1,66 @@
+# Stavyansh Mishra
+
+Robotics software & embedded hardware | ROS 2 · Nav2 · STM32 · PCB design
+
+Undergraduate at VIT Vellore, senior in the Core-Payload domain of **Team Vyadh**, our Mars rover team. I work on both ends of a robot: the boards and firmware that make it move, and the navigation software that decides where it goes.
+
+---
+
+## Mars rover autonomous navigation
+[repo](https://github.com/Stavyansh/mars-rover-nav) · [interactive explainer](https://stavyansh.github.io/mars-rover-nav/) · ROS 2 Jazzy, Gazebo Harmonic, PyTorch, ONNX
+
+A six-wheeled rover on a simulated Mars that picks its own science targets, finds its position without GPS, reads the ground in front of it and plans around sand. Built in 11 versions, one ability at a time, each measured on worlds it never trained on.
+
+- terrain-segmentation U-Net: mean IoU **0.92** on 10 unseen worlds (a simple colour rule scores 0.35)
+- terrain-aware planning: **2.5× less sand** driven (3.3 vs 8.1 m) for 11% more distance
+- D* Lite replanning in **4.3 ms** vs 41.6 ms for A*, same routes
+- camera-only navigation: **16 of 16** trips on 8 unseen worlds, about 560 m
+- on real NASA Curiosity photos: IoU 0.22 trained on simulation only, **0.64** after training on real photos
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/mars-rover-nav/main/docs/img/demo.gif" width="640"/>
+</p>
+
+---
+
+## Warehouse AMR fleet
+[repo](https://github.com/Stavyansh/warehouse-fleet) · ROS 2 Jazzy, Nav2, Open-RMF, Gazebo Harmonic
+
+A simulated warehouse where a fleet of robots takes orders, drives the aisles with Nav2, shares space through Open-RMF, recharges, and recovers when a robot fails. v7 of 12 done.
+
+- planner swap (NavFn + DWB → Smac 2D + MPPI): goal success **92% → 98%**, closest obstacle gap 0.01 → 0.10 m
+- Open-RMF vs plain Nav2, head-on swaps through a 1 m passage: closest gap **1.12 vs 0.14 m**, 0 vs 9 near misses
+- my own dispatcher (Hungarian matching, battery feasibility) vs RMF's bidding, 6 robots on held-out seeds: robot-robot contacts **19 vs 41** per run, 15% less driving
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/warehouse-fleet/main/docs/img/v5_compare.png" width="640"/>
+</p>
+
+---
+
+## Rover electronics, Team Vyadh
+
+- [**LoRa link**](https://github.com/Stavyansh/LoRa-low-latency-communication-link): STM32F103 (Blue Pill) + SX1278 RA-02 bidirectional low-latency link, STM32CubeIDE / HAL
+- [**PCBs**](https://github.com/Stavyansh/PCB-Design):
+  - STM32F103 CAN node boards with TI eFuse protection
+  - a LoRa + CAN-passthrough telemetry carrier for the Blue Pill
+  - an 8-port CAN hub that feeds the rover's on-board laptop
+  - a 3-in / 6-out power distribution splitter with a 1 mΩ current shunt on every channel (two revisions fabbed)
+  - a 4-layer STM32F103 + RFM95W dev board with USB-C, CAN and a separate LoRa supply rail
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/PCB-Design/master/stm32_rfm96w_devboard/Screenshot%202026-03-10%20010613.jpg" width="640"/>
+</p>
+
+---
+
+## Smaller builds
+
+- [ESPNOW-BOT](https://github.com/Stavyansh/ESPNOW-BOT): two-ESP32 wireless rover over ESP-NOW with a flame-sensor alarm
+- [Multimodal vibration detection](https://github.com/Stavyansh/Multimodal-vibration-detection-system): ADXL335 analog chain vs MPU6050 IMU on an Arduino Due, scored by a figure of merit
+- [Line follower](https://github.com/Stavyansh/line-follower-lite): two-sensor IR line follower, Arduino Uno + L298N
+- [Adaptive street lighting](https://github.com/Stavyansh/adaptive-street-lighting-system): LDR + IR motion sensors that brighten each zone's light
+
+---
+
+<sub>The ROS 2 projects run in simulation; every number above comes from the linked repo.</sub>
