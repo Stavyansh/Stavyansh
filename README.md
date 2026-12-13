@@ -1,8 +1,8 @@
 # Stavyansh Mishra
 
-Robotics software & embedded hardware | ROS 2 · Nav2 · STM32 · PCB design
+**Electronics & Embedded Systems | PCB Design | Firmware | Robotics**
 
-Undergraduate at VIT Vellore, senior in the Core-Payload domain of **Team Vyadh**, our Mars rover team. I work on both ends of a robot: the boards and firmware that make it move, and the navigation software that decides where it goes.
+I work where hardware meets firmware, and software meets copper. I simulate it, route it, flash it and probe it until it behaves.
 
 ---
 
