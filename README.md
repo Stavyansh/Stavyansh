@@ -42,7 +42,7 @@ A simulated warehouse where a fleet of robots takes orders, drives the aisles wi
 
 - [**LoRa link**](https://github.com/Stavyansh/LoRa-low-latency-communication-link): STM32F103 (Blue Pill) + SX1278 RA-02 bidirectional low-latency link, STM32CubeIDE / HAL
 - [**PCBs**](https://github.com/Stavyansh/PCB-Design):
-  - [**Shakti V1**](https://github.com/Stavyansh/PCB-Design/tree/master/shakti-pdb): the rover's 24 V power distribution board, a 12-XT60 bus with six isolated current-sense channels (WCS1700 Hall sensors, ±70 A), powered from dedicated L7805 5 V supplies kept clear of motor noise
+  - [**Shakti V1**](https://github.com/Stavyansh/PCB-Design/tree/master/shakti-pdb): the rover's 24 V power distribution board, fabricated and powering six 20 A motor drivers on the bench: a 12-XT60 bus with six isolated current-sense channels (WCS1700 Hall sensors, ±70 A), powered from dedicated L7805 5 V supplies kept clear of motor noise
   - STM32F103 CAN node boards with TI eFuse protection
   - a LoRa + CAN-passthrough telemetry carrier for the Blue Pill
   - an 8-port CAN hub that feeds the rover's on-board laptop
