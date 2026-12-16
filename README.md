@@ -4,11 +4,15 @@
 
 I work where hardware meets firmware, and software meets copper. I simulate it, route it, flash it and probe it until it behaves.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-stavyansh.dev-111111?style=flat-square)](https://stavyansh.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-stavyansh29-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stavyansh29)
-[![X](https://img.shields.io/badge/X-@mishrastavyansh-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mishrastavyansh)
-[![Gmail](https://img.shields.io/badge/Gmail-mishrastavyansh@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mishrastavyansh@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2E7D32?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/Stavyansh/Stavyansh/blob/main/StavyanshMishra_VITVELLORE28.pdf)
+<p>
+  <a href="https://stavyansh.dev"><img src="https://img.shields.io/badge/Portfolio-stavyansh.dev-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: stavyansh.dev"/></a>
+  <a href="https://www.linkedin.com/in/stavyansh-mishra29"><img src="https://img.shields.io/badge/LinkedIn-Stavyansh_Mishra-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/></a>
+  <a href="https://x.com/mishrastavyansh"><img src="https://img.shields.io/badge/X-@mishrastavyansh-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @mishrastavyansh"/></a>
+  <a href="mailto:mishrastavyansh@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://github.com/Stavyansh/Stavyansh/blob/main/StavyanshMishra_VITVELLORE28.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume (PDF)"/></a>
+</p>
+
+**Email:** mishrastavyansh@gmail.com
 
 B.Tech ECE at VIT Vellore (2024–2028) · Senior Core, Electrical & Electronics, [Team Vyadh](https://github.com/Stavyansh/PCB-Design) Mars rover team
 
