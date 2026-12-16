@@ -4,9 +4,15 @@
 
 I work where hardware meets firmware, and software meets copper. I simulate it, route it, flash it and probe it until it behaves.
 
-ECE undergraduate at VIT Vellore · Senior core (E&E), [Team Vyadh](https://github.com/Stavyansh/PCB-Design) rover team · Portfolio: **[stavyansh.dev](https://stavyansh.dev)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-stavyansh.dev-111111?style=flat-square)](https://stavyansh.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-stavyansh29-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stavyansh29)
+[![X](https://img.shields.io/badge/X-@mishrastavyansh-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mishrastavyansh)
+[![Gmail](https://img.shields.io/badge/Gmail-mishrastavyansh@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mishrastavyansh@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2E7D32?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/Stavyansh/Stavyansh/blob/main/StavyanshMishra_VITVELLORE28.pdf)
 
-**Tools:** Altium Designer, KiCad, ngspice · STM32 (CubeIDE / HAL), ESP32, Arduino · C, Python · ROS 2, Nav2, Gazebo · PyTorch
+B.Tech ECE at VIT Vellore (2024–2028) · Senior Core, Electrical & Electronics, [Team Vyadh](https://github.com/Stavyansh/PCB-Design) Mars rover team
+
+**Tools:** Altium Designer, STM32CubeIDE, MATLAB, Multisim, Fusion 360, Quartus · STM32 (HAL, DMA, FMAC), ESP32 · C, C++, Python, Verilog · ROS 2, Gazebo, PyTorch, OpenCV
 
 ---
 
