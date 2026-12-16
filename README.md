@@ -4,6 +4,10 @@
 
 I work where hardware meets firmware, and software meets copper. I simulate it, route it, flash it and probe it until it behaves.
 
+ECE undergraduate at VIT Vellore · Senior core (E&E), [Team Vyadh](https://github.com/Stavyansh/PCB-Design) rover team · Portfolio: **[stavyansh.dev](https://stavyansh.dev)**
+
+**Tools:** Altium Designer, KiCad, ngspice · STM32 (CubeIDE / HAL), ESP32, Arduino · C, Python · ROS 2, Nav2, Gazebo · PyTorch
+
 ---
 
 ## Mars rover autonomous navigation
@@ -38,11 +42,23 @@ A simulated warehouse where a fleet of robots takes orders, drives the aisles wi
 
 ---
 
+## STM32 signal processing, measured on the board
+
+- [**FMAC filter bench**](https://github.com/Stavyansh/g474-fmac-filter-bench): real-time FIR/IIR filtering on the STM32G474's FMAC hardware unit, with a self-test loop (DAC → ADC → FMAC → laptop) instead of an oscilloscope. Output is **bit-identical** to a Python model for all six filters, **3.7× fewer cycles** than the CMSIS-DSP software filter, **1.7 %** CPU load with DMA at 50 kS/s.
+- [**SOC EKF bench**](https://github.com/Stavyansh/soc-ekf-bench): battery state-of-charge estimation with an extended Kalman filter (2-RC cell model), tested against a PyBaMM cell in simulated EV driving and run on a NUCLEO-G474RE. Worst-case error **0.9 % vs 2.3 %** for plain coulomb counting, and **3.8 % vs 9.0 %** with a biased current sensor.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/g474-fmac-filter-bench/main/docs/results/filter_working.gif" width="640"/>
+</p>
+
+---
+
 ## Rover electronics, Team Vyadh
 
 - [**LoRa link**](https://github.com/Stavyansh/LoRa-low-latency-communication-link): STM32F103 (Blue Pill) + SX1278 RA-02 bidirectional low-latency link, STM32CubeIDE / HAL
 - [**PCBs**](https://github.com/Stavyansh/PCB-Design):
   - [**Shakti V1**](https://github.com/Stavyansh/PCB-Design/tree/master/shakti-pdb): the rover's 24 V power distribution board, fabricated and powering six 20 A motor drivers on the bench: a 12-XT60 bus with six isolated current-sense channels (WCS1700 Hall sensors, ±70 A), powered from dedicated L7805 5 V supplies kept clear of motor noise
+  - [**Sirius**](https://github.com/Stavyansh/PCB-Design/tree/master/power-distribution-board): the earlier 24 V rover PDB (rev 2): eight XT60 outputs, each with **high-side current sensing through a 0.1 mΩ shunt**, MOSFET reverse-polarity protection and an exposed-copper bus built up with solder
   - STM32F103 CAN node boards with TI eFuse protection
   - a LoRa + CAN-passthrough telemetry carrier for the Blue Pill
   - an 8-port CAN hub that feeds the rover's on-board laptop
@@ -64,4 +80,4 @@ A simulated warehouse where a fleet of robots takes orders, drives the aisles wi
 
 ---
 
-<sub>The ROS 2 projects run in simulation; every number above comes from the linked repo.</sub>
+<sub>The ROS 2 projects and the battery model run in simulation; the STM32 results are measured on the board. Every number above comes from the linked repo.</sub>
