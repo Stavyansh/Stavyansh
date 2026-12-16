@@ -14,7 +14,7 @@ I work where hardware meets firmware, and software meets copper. I simulate it, 
 
 **Email:** mishrastavyansh@gmail.com
 
-B.Tech ECE at VIT Vellore (2024–2028) · Senior Core, Electrical & Electronics, [Team Vyadh](https://github.com/Stavyansh/PCB-Design) Mars rover team
+B.Tech ECE at VIT Vellore (2024–2028) · Senior Core, Electrical & Electronics, [Team Vyadh](https://teamvyadh.com) Mars rover team
 
 **Tools:** Altium Designer, STM32CubeIDE, MATLAB, Multisim, Fusion 360, Quartus · STM32 (HAL, DMA, FMAC), ESP32 · C, C++, Python, Verilog · ROS 2, Gazebo, PyTorch, OpenCV
 
@@ -63,7 +63,7 @@ A simulated warehouse where a fleet of robots takes orders, drives the aisles wi
 
 ---
 
-## Rover electronics, Team Vyadh
+## Rover electronics, [Team Vyadh](https://teamvyadh.com)
 
 - [**LoRa link**](https://github.com/Stavyansh/LoRa-low-latency-communication-link): STM32F103 (Blue Pill) + SX1278 RA-02 bidirectional low-latency link, STM32CubeIDE / HAL
 - [**PCBs**](https://github.com/Stavyansh/PCB-Design):
