@@ -18,7 +18,7 @@ Check out my portfolio at **[stavyansh.dev](https://stavyansh.dev)**.
 
 B.Tech ECE at VIT Vellore (2024–2028) · Senior Core, Electrical & Electronics, [Team Vyadh](https://teamvyadh.com) Mars rover team
 
-**Tools:** Altium Designer, STM32CubeIDE, MATLAB, Multisim, Fusion 360, Quartus · STM32 (HAL, DMA, FMAC), ESP32 · C, C++, Python, Verilog · ROS 2, Gazebo, PyTorch, OpenCV
+**Tools:** Altium Designer, KiCad, STM32CubeIDE, MATLAB, Multisim, Fusion 360, Quartus · STM32 (HAL, DMA, FMAC), ESP32 · C, C++, Python, Verilog · ROS 2, Gazebo, PyTorch, OpenCV
 
 ---
 
@@ -50,6 +50,22 @@ A six-wheeled rover on a simulated Mars that picks its own science targets, find
 
 ---
 
+## MSPM0 black box, a motion recorder board for robots
+[repo](https://github.com/Stavyansh/mspm0-black-box) · KiCad, ngspice, openEMS
+
+A 48 × 40 mm two-layer board designed to record a robot's motion and GPS position on a microSD card. It has a TI MSPM0G3507 microcontroller, an LSM6DS3 motion sensor and a u-blox MAX-M10S GPS module with an SMA antenna connector, all powered over USB-C. This is a design project: checked and simulated, but not fabricated, and no firmware is written.
+
+- GPS antenna line: under **0.4 %** of the signal power reflected, from a 3D field simulation of the board's copper
+- 3.3 V supply holds **3.27 to 3.30 V** in ngspice while the SD card and GPS switch their loads
+- one connected ground area covers **87 %** of the bottom layer, with ground beneath all but 0.04 mm of the 10.8 mm SD clock track
+- Gerber files read back and compared with the schematic: **77 nets**, no shorts or breaks
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/mspm0-black-box/main/images/board.png" width="640" alt="3D view of the MSPM0 black box board"/>
+</p>
+
+---
+
 ## Rover electronics, [Team Vyadh](https://teamvyadh.com)
 
 - [**LoRa link**](https://github.com/Stavyansh/LoRa-low-latency-communication-link): STM32F103 (Blue Pill) + SX1278 RA-02 bidirectional low-latency link, STM32CubeIDE / HAL
@@ -77,4 +93,4 @@ A six-wheeled rover on a simulated Mars that picks its own science targets, find
 
 ---
 
-<sub>The ROS 2 projects and the battery model run in simulation; the STM32 results are measured on the board. Every number above comes from the linked repo.</sub>
+<sub>The ROS 2 projects and the battery model run in simulation; the STM32 results are measured on the board; the MSPM0 board is simulated and has not been built. Every number above comes from the linked repo.</sub>
