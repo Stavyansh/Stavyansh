@@ -66,6 +66,22 @@ A pacemaker's pulse can never be late, even while the chip is busy with slow job
 
 ---
 
+## NFC card that runs on the phone's power
+[repo](https://github.com/Stavyansh/nfc-card) · [numbered parts](https://stavyansh.dev/boards/nfc-card/#build) · KiCad, STM32L011, ngspice
+
+A business card that is also a circuit board, the size of a bank card. Tap it with a phone and it opens my portfolio, while seven red LEDs light up as the Big Dipper. It has no battery: everything runs on power harvested from the phone's NFC field. This is a finished design, not made yet.
+
+- in the weakest field the NFC standard allows, **44 %** of the available power is still spare in ngspice, worst case
+- seven LEDs on four pins, only one lit at any instant, so more LEDs don't need more power
+- 4-turn antenna drawn on the board, calculated to resonate near **13.7 MHz** with the chip (target 13.56 MHz)
+- design rules, every net and the factory files checked: no errors, breaks or shorts
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/nfc-card/main/images/front.png" width="640" alt="3D view of the blue NFC card: a traveller with a lantern before a full moon, and seven LEDs as the Big Dipper"/>
+</p>
+
+---
+
 ## MSPM0 black box, a motion recorder board for robots
 [repo](https://github.com/Stavyansh/mspm0-black-box) · KiCad, ngspice, openEMS
 
@@ -109,4 +125,4 @@ A 48 × 40 mm two-layer board designed to record a robot's motion and GPS positi
 
 ---
 
-<sub>The ROS 2 projects and the battery model run in simulation; the STM32 results are measured on the board; the MSPM0 board is simulated and has not been built. Every number above comes from the linked repo.</sub>
+<sub>The ROS 2 projects and the battery model run in simulation; the STM32 results are measured on the board; the NFC card and the MSPM0 board are simulated and have not been built. Every number above comes from the linked repo.</sub>
