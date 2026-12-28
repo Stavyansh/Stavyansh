@@ -39,6 +39,22 @@ A six-wheeled rover on a simulated Mars that picks its own science targets, find
 
 ---
 
+## Pacemaker firmware on an STM32, and why it needs an RTOS
+[repo](https://github.com/Stavyansh/g474-pacemaker-rtos) · [try it live](https://stavyansh.dev/projects/g474-pacemaker-rtos/#try) · STM32G474, FreeRTOS, C, Python
+
+A pacemaker's pulse can never be late, even while the chip is busy with slow jobs. This one runs on a NUCLEO-G474RE and paces a heart simulated on the laptop, then runs the same code without an RTOS to show what goes wrong. A teaching project, not a medical device.
+
+- pace timing error with the CPU 80 % busy: **12 µs** under FreeRTOS, 67 ms in a super-loop
+- during ECG downloads: **no pauses** under FreeRTOS, two pauses of 2.4 s in the super-loop
+- when the analysis code hangs: that task restarts in **1.0 s** and pacing carries on; the super-loop stops pacing for 5.2 s and the watchdog resets the chip
+- 10-minute soak test: **801 paces**, worst error 21 µs, no pauses and no reboots
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stavyansh/g474-pacemaker-rtos/main/media/compare_download.gif" width="720" alt="The same pacemaker test side by side: FreeRTOS paces on time during a download, the super-loop leaves the heart 2.4 s without a beat"/>
+</p>
+
+---
+
 ## STM32 signal processing, measured on the board
 
 - [**FMAC filter bench**](https://github.com/Stavyansh/g474-fmac-filter-bench): real-time FIR/IIR filtering on the STM32G474's FMAC hardware unit, with a self-test loop (DAC → ADC → FMAC → laptop) instead of an oscilloscope. Output is **bit-identical** to a Python model for all six filters, **3.7× fewer cycles** than the CMSIS-DSP software filter, **1.7 %** CPU load with DMA at 50 kS/s.
